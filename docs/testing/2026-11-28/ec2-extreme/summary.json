@@ -1,0 +1,10 @@
+{
+  "attemptedCycles": 12,
+  "completedCycles": 11,
+  "passingCycles": 3,
+  "successfulListAndDetailReads": 3134827,
+  "reviewedInvoices": 2527,
+  "harnessErrors": 35,
+  "started": "2026-11-28T10:40:18Z",
+  "ended": "2026-11-28T16:30:00Z"
+}
